@@ -1,0 +1,69 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+hosting.env
+
+# Analytics data
+analytics_data.json
+
+# Firebase credentials
+firebase-credentials.json
+firebase-credentials-*.json
+
+# Firebase cache (contains hashed passwords and sensitive data)
+firebase_cache.json
+firebase_cache.*.json
+bot_cache*.json
+
+# Backup files
+firebase_backup_*.json
+database_backup*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
+commands_review.html
+export_firebase_data.py
+database_report.html
+sac_bot_dashboard.html
+sac_bot_cache_export_20260919_131956.json
+.DS_Store
+.DS_Store
+.DS_Store
+staff-sac-bot/
+sac-bot-backend/
+.DS_Store
