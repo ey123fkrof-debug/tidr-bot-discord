@@ -24,8 +24,8 @@ Treat the bot token like a password. Do not share it or commit it to GitHub. If 
 In Terminal (macOS/Linux) or PowerShell (Windows):
 
 ```bash
-git clone https://github.com/eyalbr2209-wq/tldr-discord-bot.git
-cd tldr-discord-bot
+git clone https://github.com/ey123fkrof-debug/tidr-bot-discord.git
+cd tidr-bot-discord
 python3 -m venv .venv
 ```
 

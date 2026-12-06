@@ -1,7 +1,8 @@
 # TL;DR Discord Bot
 
-[![Tests](https://github.com/eyalbr2209-wq/tldr-discord-bot/actions/workflows/tests.yml/badge.svg)](https://github.com/eyalbr2209-wq/tldr-discord-bot/actions/workflows/tests.yml)
-[![License: MIT](https://img.shields.io/github/license/eyalbr2209-wq/tldr-discord-bot)](LICENSE)
+[![License: MIT](https://img.shields.io/github/license/ey123fkrof-debug/tidr-bot-discord)](LICENSE)
+
+**Source code:** [GitHub](https://github.com/ey123fkrof-debug/tidr-bot-discord)
 
 An open-source Discord bot that summarizes recent channel and thread discussions with `/tldr`. Results are structured, private by default, and can be shared publicly with one click. Choose Claude (Anthropic), ChatGPT (OpenAI), Gemini, Groq, OpenRouter, or a local Ollama server.
 
@@ -34,8 +35,8 @@ The bot synchronizes the `/tldr` command globally by default. Set `DISCORD_GUILD
 ## Install and run
 
 ```bash
-git clone https://github.com/eyalbr2209-wq/tldr-discord-bot.git
-cd tldr-discord-bot
+git clone https://github.com/ey123fkrof-debug/tidr-bot-discord.git
+cd tidr-bot-discord
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
